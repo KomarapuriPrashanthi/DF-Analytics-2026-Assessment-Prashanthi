@@ -8,6 +8,7 @@ Develop an end-to-end analytics and machine learning solution to predict househo
 ## 📊 2. Dataset & Data Preparation
 
 The dataset contains **19,735 observations** recorded at 10-minute intervals over approximately 4.5 months.
+
 **To reproduce the project:** Download the supplied `energydata_complete.csv` dataset and place it inside the `data/` folder before running the notebook.
 
 - **Targets:** `Appliances`, `lights`
