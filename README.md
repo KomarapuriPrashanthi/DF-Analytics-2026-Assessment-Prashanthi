@@ -45,6 +45,12 @@ Engineered:
 
 Multiple models were compared against a mean baseline using validation MAE and RMSE.
 
+**Models Compared:**
+- `DummyRegressor` – Mean baseline model
+- `RandomForestRegressor`
+- `ExtraTreesRegressor`
+- `HistGradientBoostingRegressor`
+
 **Selected models:**
 
 | Target | Final model |
